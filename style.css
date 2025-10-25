@@ -1,0 +1,317 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color:  #1B1B1B;
+    color: white;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+li{
+    list-style-type:none
+}
+ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+    margin: 76px;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+}
+.hero h1{
+    font-size: 88px;
+    text-align: center;
+}
+.mainsection{
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 150px;
+}
+.part1 #start{
+    margin-top: 40px;
+    background: linear-gradient(180deg, #7E61FF 0%, #FFBD7E 232%);
+    width: 100px;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+    font-weight: 600;
+
+}
+.part1{
+    margin-top: -160px;
+    
+
+}
+.part2{
+    margin-top: 300px;
+    background: linear-gradient(235.81deg, rgba(255, 255, 255, 0.08) 7.67%, rgba(126, 97, 255, 0.19) 121.98%);
+    width: 150px;
+    height: 150px;
+    padding: 10px;
+}
+.part4{
+    margin-top: -380px;
+    display: flex;
+    gap: 20px;
+}
+.part2 p{
+    margin-top: 90px;
+}
+.part3 img{
+    height: 700px;
+    margin-top: -80px;
+    margin-left: -50px;
+}
+.part5{
+    background-image: url(Group\ 25.png);
+    
+}
+.mainsection h1{
+    font-size: 75px;
+    
+}
+.mainsection{
+    gap: 50px;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+.card1{
+    height: 300px;
+    width: 300px;
+}
+.card2{
+    height: 300px;
+    width: 300px;
+    background-color: whitesmoke;
+}
+.card3{
+    height: 300px;
+    width: 300px;
+}
+.profile1{
+    text-align: center;
+    margin-top: 100px;
+}
+.profile1 h1{
+    margin-bottom: 50px;
+}
+.profile2{
+    display: flex;
+    justify-content: space-between;
+    padding: 100px;
+    background: linear-gradient(235.81deg, rgba(255, 255, 255, 0.08) 7.67%, rgba(126, 97, 255, 0.09) 121.98%);
+    margin: 100px;
+
+    
+}
+
+.inside2{
+   width: 560px;
+}
+.inside2 h1{
+    margin-bottom: 25px;
+    
+}
+.profile3{
+    display: flex;
+    justify-content: space-between;
+    padding: 100px;
+    background: linear-gradient(235.81deg, rgba(255, 255, 255, 0.08) 7.67%, rgba(126, 97, 255, 0.09) 121.98%);
+    margin: 100px;
+    gap: 10px;
+}
+.profile4{
+    display: flex;
+    justify-content: space-between;
+    padding: 100px;
+    background: linear-gradient(235.81deg, rgba(255, 255, 255, 0.08) 7.67%, rgba(126, 97, 255, 0.09) 121.98%);
+    margin: 100px;
+    gap: 60px;
+}
+.header{
+    text-align: center;
+}
+.cart{
+    
+    display: block;
+    width: 400px;
+    height: 400px;
+    margin-top: 50px;
+    padding: 100px;
+}
+.clients2{
+    display: flex;
+    gap: 15px;
+}
+.client5{
+    text-align: center;
+    margin-top: 50px;
+}
+.mastercoupn{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.client5 .mastercoupn .coupns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 468px;
+    height: 137px;
+   
+}
+.coupns{
+    background: #2D2D30;
+    gap: 50px;
+    margin: 50px;
+
+   
+}
+
+/* ====== UI ENHANCEMENTS WITHOUT CHANGING SIZE ====== */
+
+/* General Soft Glow & Transitions */
+* {
+  transition: all 0.3s ease;
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+/* Navbar Styling */
+nav {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 25px rgba(126, 97, 255, 0.15);
+    margin-bottom: 20px;
+    height: 150px;
+
+}
+
+ul li a {
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+ul li a:hover {
+  color: #7E61FF;
+  text-shadow: 0 0 10px #7E61FF;
+}
+
+/* Input Search Styling */
+ul li input {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+  color: white;
+  padding: 5px 10px;
+}
+ul li input:focus {
+  outline: none;
+  border-color: #7E61FF;
+  box-shadow: 0 0 10px #7E61FF;
+}
+
+/* Hero Section Enhancement */
+.hero h1 {
+  background: linear-gradient(90deg, #7E61FF, #FFBD7E);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 2px;
+  line-height: 1.1;
+  text-shadow: 0 0 25px rgba(126, 97, 255, 0.2);
+}
+
+/* Button Glow */
+#start {
+  cursor: pointer;
+}
+#start:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 25px rgba(126, 97, 255, 0.5);
+}
+
+/* Cards Modern Look */
+.card1, .card2, .card3 {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(126, 97, 255, 0.15);
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.03);
+}
+.card1:hover, .card2:hover, .card3:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 30px rgba(126, 97, 255, 0.25);
+}
+
+/* Section Headings */
+.mainsection h1, .profile1 h1, .header h1, .client5 h1 {
+  color: #FFBD7E;
+  text-shadow: 0 0 10px rgba(255, 189, 126, 0.6);
+}
+
+/* Profile Cards */
+.profile2, .profile3, .profile4 {
+  border-radius: 25px;
+  box-shadow: 0 0 30px rgba(126, 97, 255, 0.15);
+}
+.profile2 img, .profile3 img, .profile4 img {
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(126, 97, 255, 0.25);
+}
+
+/* Client Section */
+.cart {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  text-align: center;
+  padding: 40px;
+  box-shadow: 0 0 20px rgba(126, 97, 255, 0.2);
+}
+.cart:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 30px rgba(126, 97, 255, 0.3);
+}
+
+/* Coupon Cards */
+.coupns {
+  border-radius: 15px;
+  background: linear-gradient(180deg, #2D2D30, #3B2E60);
+  box-shadow: 0 0 25px rgba(126, 97, 255, 0.2);
+}
+.coupns:hover {
+  background: linear-gradient(180deg, #3A2F5E, #2D2D30);
+  transform: scale(1.05);
+}
+
+/* Footer Text or Small Text */
+p {
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Scrollbar Customization */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #7E61FF, #FFBD7E);
+  border-radius: 10px;
+}
